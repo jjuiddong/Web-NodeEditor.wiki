@@ -7,6 +7,9 @@ Welcome to the Web-NodeEditor wiki!
        - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/zoom.jpg?raw=true" width="300px"/>
     - edit link slot, bezierline
        - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/link.jpg?raw=true" width="300px"/>
+    - link remove, window->node refactoring
+       - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/link-edit.jpg?raw=true" width="300px"/>
+
 
 
 

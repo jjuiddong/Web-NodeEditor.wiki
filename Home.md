@@ -18,7 +18,7 @@ Welcome to the Web-NodeEditor wiki!
   - node save/load json format
      - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/node%20save-load.jpg?raw=true" width="300px"/>
   - add Node.js BackEnd WebServer
-  - MongoDB nodefile upload test
+  - nodefile upload test with MongoDB
 
 
 

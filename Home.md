@@ -15,5 +15,9 @@ Welcome to the Web-NodeEditor wiki!
      - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/variable.jpg?raw=true" width="300px" />
   - input window to edit value
      - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/input%20window.jpg?raw=true" width="300px"/>
+  - node save/load by json format
+     - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/node%20save-load.jpg?raw=true" width="300px"/>
+
+
 
 

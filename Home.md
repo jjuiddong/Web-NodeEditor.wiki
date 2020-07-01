@@ -13,7 +13,7 @@ Welcome to the Web-NodeEditor wiki!
      - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/context-menu.jpg?raw=true" width="300px"/>
   - variable node
      - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/variable.jpg?raw=true" width="300px" />
-
-
+  - input window to edit value
+     - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/input%20window.jpg?raw=true" width="300px"/>
 
 

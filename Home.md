@@ -20,6 +20,9 @@ Welcome to the Web-NodeEditor wiki!
   - add Node.js BackEnd WebServer
   - nodefile upload test with MongoDB
   - NodeFile Save/Load From BackEnd WebServer
+  - link animation
+     - <img src="https://github.com/jjuiddong/Web-NodeEditor/blob/master/Doc/link-ani.jpg?raw=true" width="300px"/>
+
 
 
 
